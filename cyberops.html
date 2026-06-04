@@ -1,0 +1,303 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberOps Exam Study Sheet</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-100 text-slate-800 leading-relaxed">
+  <main class="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8 print:max-w-none print:p-0">
+    <header class="mb-8 rounded-2xl bg-gradient-to-br from-slate-900 to-blue-700 p-6 text-white sm:p-9 print:border-2 print:border-black print:bg-none print:text-black">
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">
+        CyberOps Exam Study Sheet
+      </h1>
+      <p class="mt-3 max-w-3xl text-base text-blue-50 sm:text-lg print:text-black">
+        Simple English study notes based on the CyberOps summary PowerPoint.
+        Focus on understanding the concepts, recognizing exam traps, and memorizing the key commands and definitions.
+      </p>
+    </header>
+
+    <section>
+      <h2 class="mb-4 border-b-2 border-slate-300 pb-2 text-2xl font-bold text-slate-900">
+        Main CyberOps Topics
+      </h2>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="font-bold text-slate-900">1. Network Fundamentals</h3>
+          <p class="mt-2">Communication rules, protocols, TCP/IP layers, encapsulation, cables, binary, and IP basics.</p>
+        </article>
+
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="font-bold text-slate-900">2. Routing and OSPF</h3>
+          <p class="mt-2">Routing vs forwarding, link costs, link-state routing, OSPF areas, router ID, DR/BDR, and default routes.</p>
+        </article>
+
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="font-bold text-slate-900">3. ACLs</h3>
+          <p class="mt-2">Packet filtering, standard vs extended ACLs, inbound/outbound direction, placement, and implicit deny.</p>
+        </article>
+
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="font-bold text-slate-900">4. Security Tools and Attacks</h3>
+          <p class="mt-2">pfSense, DHCP, DNS, IDS/IPS, syslog, NTP, SNMP, AAA, MITM, and BGP hijacking.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mb-4 border-b-2 border-slate-300 pb-2 text-2xl font-bold text-slate-900">
+        Key Concepts Explained Simply
+      </h2>
+
+      <article class="rounded-xl border border-blue-200 border-l-8 border-l-blue-600 bg-blue-50 p-5">
+        <span class="inline-block rounded-full bg-blue-600 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
+          Must know for exam
+        </span>
+        <h3 class="mt-3 font-bold text-slate-900">Network Communication</h3>
+        <ul class="mt-2 list-disc space-y-1 pl-5">
+          <li>Every network message needs a <strong>sender</strong>, a <strong>receiver</strong>, and a <strong>channel</strong>.</li>
+          <li>Devices must follow the same rules. These rules are called <strong>protocols</strong>.</li>
+          <li>Protocols define formatting, timing, addressing, delivery, and error handling.</li>
+        </ul>
+      </article>
+
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="font-bold text-slate-900">TCP/IP Model</h3>
+          <ul class="mt-2 list-disc space-y-1 pl-5">
+            <li><strong>Application:</strong> user services like web, DNS, email.</li>
+            <li><strong>Transport:</strong> TCP/UDP communication between applications.</li>
+            <li><strong>Internet:</strong> IP addressing and routing.</li>
+            <li><strong>Network Access:</strong> Ethernet, Wi-Fi, frames, and physical media.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-xl border border-teal-200 border-l-8 border-l-teal-700 bg-teal-50 p-5">
+          <h3 class="font-bold text-slate-900">Memory Tip</h3>
+          <p class="mt-2"><strong>Application → Transport → Internet → Network Access</strong></p>
+          <p class="mt-2">Think: <strong>Apps Talk In Networks.</strong></p>
+        </article>
+      </div>
+
+      <article class="mt-4 rounded-xl border border-blue-200 border-l-8 border-l-blue-600 bg-blue-50 p-5">
+        <h3 class="font-bold text-slate-900">Encapsulation</h3>
+        <p class="mt-2">Encapsulation means data gets wrapped with extra information as it moves down the network stack.</p>
+        <p class="mt-2"><strong>Memorize:</strong> <code class="rounded bg-slate-200 px-1 py-0.5">Data → Segment → Packet → Frame → Bits</code></p>
+      </article>
+
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <h3 class="font-bold text-slate-900">Routing vs Forwarding</h3>
+          <ul class="mt-2 list-disc space-y-1 pl-5">
+            <li><strong>Routing:</strong> choosing the best path through the network.</li>
+            <li><strong>Forwarding:</strong> sending a packet out the correct local interface.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-xl border border-teal-200 border-l-8 border-l-teal-700 bg-teal-50 p-5">
+          <h3 class="font-bold text-slate-900">Memory Tip</h3>
+          <p class="mt-2"><strong>Routing is the plan. Forwarding is the action.</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mb-4 border-b-2 border-slate-300 pb-2 text-2xl font-bold text-slate-900">
+        Important Definitions
+      </h2>
+
+      <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+        <table class="min-w-[680px] w-full border-collapse text-left">
+          <thead class="bg-slate-200">
+            <tr>
+              <th class="p-3 font-bold">Term</th>
+              <th class="p-3 font-bold">Simple Meaning</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr><td class="p-3 font-semibold">Unicast</td><td class="p-3">One sender to one receiver.</td></tr>
+            <tr><td class="p-3 font-semibold">Multicast</td><td class="p-3">One sender to selected receivers.</td></tr>
+            <tr><td class="p-3 font-semibold">Broadcast</td><td class="p-3">One sender to all devices in the broadcast domain. IPv4 uses it; IPv6 does not.</td></tr>
+            <tr><td class="p-3 font-semibold">Packet filtering</td><td class="p-3">Allowing or blocking packets based on header information.</td></tr>
+            <tr><td class="p-3 font-semibold">ACL</td><td class="p-3">Access Control List: a list of permit/deny rules.</td></tr>
+            <tr><td class="p-3 font-semibold">ACE</td><td class="p-3">Access Control Entry: one rule inside an ACL.</td></tr>
+            <tr><td class="p-3 font-semibold">Implicit deny</td><td class="p-3">A hidden final ACL rule that blocks all traffic not permitted.</td></tr>
+            <tr><td class="p-3 font-semibold">IDS</td><td class="p-3">Intrusion Detection System: detects suspicious activity and alerts.</td></tr>
+            <tr><td class="p-3 font-semibold">IPS</td><td class="p-3">Intrusion Prevention System: detects and blocks suspicious activity.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mb-4 border-b-2 border-slate-300 pb-2 text-2xl font-bold text-slate-900">
+        OSPF Exam Focus
+      </h2>
+
+      <article class="rounded-xl border border-blue-200 border-l-8 border-l-blue-600 bg-blue-50 p-5">
+        <span class="inline-block rounded-full bg-blue-600 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
+          Must know for exam
+        </span>
+        <ul class="mt-3 list-disc space-y-1 pl-5">
+          <li><strong>OSPF</strong> is a link-state routing protocol.</li>
+          <li>OSPF uses <strong>Dijkstra/SPF</strong> to calculate the shortest path.</li>
+          <li>OSPF uses <strong>cost</strong>. Lower cost usually wins.</li>
+          <li>Single-area OSPF should normally use <code class="rounded bg-slate-200 px-1 py-0.5">area 0</code>.</li>
+          <li>OSPF routers build a neighbor table, LSDB/topology table, and routing table.</li>
+        </ul>
+      </article>
+
+      <div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white">
+        <table class="min-w-[680px] w-full border-collapse text-left">
+          <thead class="bg-slate-200">
+            <tr>
+              <th class="p-3 font-bold">OSPF Item</th>
+              <th class="p-3 font-bold">What to Remember</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr><td class="p-3 font-semibold">Router ID</td><td class="p-3">Priority order: manual router ID, highest loopback IP, highest active physical IP.</td></tr>
+            <tr><td class="p-3 font-semibold">DR/BDR</td><td class="p-3">Used on multiaccess networks to reduce unnecessary updates.</td></tr>
+            <tr><td class="p-3 font-semibold">Passive interface</td><td class="p-3">Advertises the network but stops OSPF hello/update messages.</td></tr>
+            <tr><td class="p-3 font-semibold">Wildcard mask</td><td class="p-3">Inverse of subnet mask. Example: <code class="rounded bg-slate-200 px-1 py-0.5">255.255.255.0</code> becomes <code class="rounded bg-slate-200 px-1 py-0.5">0.0.0.255</code>.</td></tr>
+            <tr><td class="p-3 font-semibold">Default route</td><td class="p-3"><code class="rounded bg-slate-200 px-1 py-0.5">0.0.0.0/0</code>. Advertise with <code class="rounded bg-slate-200 px-1 py-0.5">default-information originate</code>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <article class="mt-4 rounded-xl border border-amber-200 border-l-8 border-l-amber-500 bg-amber-50 p-5">
+        <h3 class="font-bold text-slate-900">Write This Down</h3>
+        <p class="mt-2"><code class="rounded bg-slate-200 px-1 py-0.5">show ip ospf neighbor</code> checks OSPF neighbors.</p>
+        <p><code class="rounded bg-slate-200 px-1 py-0.5">show ip ospf database</code> checks the OSPF database.</p>
+        <p><code class="rounded bg-slate-200 px-1 py-0.5">show ip route</code> checks the routing table.</p>
+      </article>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mb-4 border-b-2 border-slate-300 pb-2 text-2xl font-bold text-slate-900">
+        ACL Exam Focus
+      </h2>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <article class="rounded-xl border border-blue-200 border-l-8 border-l-blue-600 bg-blue-50 p-5">
+          <h3 class="font-bold text-slate-900">Standard ACL</h3>
+          <ul class="mt-2 list-disc space-y-1 pl-5">
+            <li>Filters only by <strong>source IPv4 address</strong>.</li>
+            <li>Place close to the <strong>destination</strong>.</li>
+            <li>Number ranges: <code class="rounded bg-slate-200 px-1 py-0.5">1-99</code> and <code class="rounded bg-slate-200 px-1 py-0.5">1300-1999</code>.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-xl border border-blue-200 border-l-8 border-l-blue-600 bg-blue-50 p-5">
+          <h3 class="font-bold text-slate-900">Extended ACL</h3>
+          <ul class="mt-2 list-disc space-y-1 pl-5">
+            <li>Filters by source, destination, protocol, and ports.</li>
+            <li>Place close to the <strong>source</strong>.</li>
+            <li>Number ranges: <code class="rounded bg-slate-200 px-1 py-0.5">100-199</code> and <code class="rounded bg-slate-200 px-1 py-0.5">2000-2699</code>.</li>
+          </ul>
+        </article>
+      </div>
+
+      <article class="mt-4 rounded-xl border border-red-200 border-l-8 border-l-red-600 bg-red-50 p-5">
+        <h3 class="font-bold text-slate-900">Common ACL Traps</h3>
+        <ul class="mt-2 list-disc space-y-1 pl-5">
+          <li>ACLs are read from top to bottom.</li>
+          <li>First match wins.</li>
+          <li>Every ACL ends with hidden <code class="rounded bg-slate-200 px-1 py-0.5">deny any</code>.</li>
+          <li>An ACL needs at least one permit statement or everything is blocked.</li>
+          <li>ACLs do not filter packets created by the router itself.</li>
+        </ul>
+      </article>
+
+      <article class="mt-4 rounded-xl border border-amber-200 border-l-8 border-l-amber-500 bg-amber-50 p-5">
+        <h3 class="font-bold text-slate-900">Write This Down</h3>
+        <p class="mt-2"><strong>Standard ACL = source only = near destination.</strong></p>
+        <p><strong>Extended ACL = source + destination + protocol + port = near source.</strong></p>
+        <p>Verify ACLs with <code class="rounded bg-slate-200 px-1 py-0.5">show access-lists</code>, <code class="rounded bg-slate-200 px-1 py-0.5">show running-config</code>, and <code class="rounded bg-slate-200 px-1 py-0.5">show ip interface</code>.</p>
+      </article>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mb-4 border-b-2 border-slate-300 pb-2 text-2xl font-bold text-slate-900">
+        Tools, Protocols, Attacks, And Security Processes
+      </h2>
+
+      <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+        <table class="min-w-[760px] w-full border-collapse text-left">
+          <thead class="bg-slate-200">
+            <tr>
+              <th class="p-3 font-bold">Item</th>
+              <th class="p-3 font-bold">Meaning</th>
+              <th class="p-3 font-bold">Exam Note</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr><td class="p-3 font-semibold">pfSense</td><td class="p-3">Firewall/router platform.</td><td class="p-3">Used for security and network lab setups.</td></tr>
+            <tr><td class="p-3 font-semibold">DHCP</td><td class="p-3">Automatically gives IP addresses to clients.</td><td class="p-3">Do not confuse with DNS.</td></tr>
+            <tr><td class="p-3 font-semibold">DNS</td><td class="p-3">Translates names to IP addresses.</td><td class="p-3">Usually uses port <code class="rounded bg-slate-200 px-1 py-0.5">53</code>.</td></tr>
+            <tr><td class="p-3 font-semibold">Syslog</td><td class="p-3">Collects logs from devices.</td><td class="p-3">Important for monitoring and investigation.</td></tr>
+            <tr><td class="p-3 font-semibold">NTP</td><td class="p-3">Synchronizes time.</td><td class="p-3">Correct time makes logs useful.</td></tr>
+            <tr><td class="p-3 font-semibold">AAA</td><td class="p-3">Authentication, Authorization, Accounting.</td><td class="p-3">Who are you? What can you do? What did you do?</td></tr>
+            <tr><td class="p-3 font-semibold">MITM</td><td class="p-3">Man-in-the-Middle attack.</td><td class="p-3">Attacker sits between victim and destination.</td></tr>
+            <tr><td class="p-3 font-semibold">BGP hijacking</td><td class="p-3">False route advertisement.</td><td class="p-3">Can redirect internet traffic.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mb-4 border-b-2 border-slate-300 pb-2 text-2xl font-bold text-slate-900">
+        Ports To Memorize
+      </h2>
+
+      <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+        <table class="min-w-[520px] w-full border-collapse text-left">
+          <thead class="bg-slate-200">
+            <tr>
+              <th class="p-3 font-bold">Protocol</th>
+              <th class="p-3 font-bold">Port</th>
+              <th class="p-3 font-bold">Use</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr><td class="p-3 font-semibold">HTTP</td><td class="p-3">80</td><td class="p-3">Normal web traffic.</td></tr>
+            <tr><td class="p-3 font-semibold">HTTPS</td><td class="p-3">443</td><td class="p-3">Encrypted web traffic.</td></tr>
+            <tr><td class="p-3 font-semibold">SSH</td><td class="p-3">22</td><td class="p-3">Secure remote access.</td></tr>
+            <tr><td class="p-3 font-semibold">Telnet</td><td class="p-3">23</td><td class="p-3">Insecure remote access.</td></tr>
+            <tr><td class="p-3 font-semibold">DNS</td><td class="p-3">53</td><td class="p-3">Name resolution.</td></tr>
+            <tr><td class="p-3 font-semibold">FTP</td><td class="p-3">20/21</td><td class="p-3">File transfer.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mb-4 border-b-2 border-slate-300 pb-2 text-2xl font-bold text-slate-900">
+        Quick Final Exam Checklist
+      </h2>
+
+      <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <ul class="space-y-2">
+          <li>☐ I can explain the TCP/IP layers.</li>
+          <li>☐ I can explain encapsulation: <code class="rounded bg-slate-200 px-1 py-0.5">Data → Segment → Packet → Frame → Bits</code>.</li>
+          <li>☐ I know routing vs forwarding.</li>
+          <li>☐ I know link-state vs distance vector.</li>
+          <li>☐ I know what OSPF does and why it uses cost.</li>
+          <li>☐ I know OSPF router ID, DR/BDR, areas, and passive interfaces.</li>
+          <li>☐ I know standard vs extended ACLs.</li>
+          <li>☐ I know where to place ACLs.</li>
+          <li>☐ I know ACLs are read top-down and end with implicit deny.</li>
+          <li>☐ I know basic ports: HTTP 80, HTTPS 443, SSH 22, Telnet 23, DNS 53, FTP 20/21.</li>
+          <li>☐ I know IDS vs IPS, DHCP vs DNS, and pfSense as firewall/router.</li>
+          <li>☐ I can recognize MITM and BGP hijacking as traffic redirection attacks.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
+```
